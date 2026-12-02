@@ -1,6 +1,6 @@
 --- @type data.Mods
 return {
-  base = "2.1.25",
+  base = "2.1.26",
   ["khaosdata-extractor"] = "22026.803.1427",
   ["khaosdata-raw"] = "0.0.0"
 }
